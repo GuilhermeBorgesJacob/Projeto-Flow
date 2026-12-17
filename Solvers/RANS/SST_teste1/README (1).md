@@ -2,7 +2,7 @@
 
 Solver de pesquisa e estudo, escrito em **C++17 + OpenMP**, para escoamentos **2D compressíveis** (faixa de projeto: **Mach 0,3 a 0,8**) em **malhas estruturadas de 1 bloco** (topologias O, H, C e similares), com o modelo de turbulência **Menter k-ω SST-2003** de parede resolvida.
 
-> **Status:** código de pesquisa em desenvolvimento. O núcleo numérico foi verificado em casos simples (ver [Validação e limitações](#validação-e-limitações)), mas a versão SST **ainda não foi validada** contra os casos de referência da NASA. Não use os resultados para projeto ou certificação.
+> **Status:** código de pesquisa em desenvolvimento. A versão SST **ainda não foi validada** contra os casos de referência da NASA. Não use os resultados para projeto ou certificação.
 
 A teoria completa (equações, AUSM+, volumes finitos, modelo SST, condições de contorno, integração no tempo) está em **[`docs/TEORIA.md`](docs/TEORIA.md)**. Este arquivo cobre uso, parâmetros, malhas, saídas e interpretação dos resultados.
 
@@ -372,12 +372,6 @@ Os números abaixo vêm de um caso **ilustrativo e ainda não convergido** (silh
 
 Esse caso ainda oscilava em Cd e Cl, então a esteira assimétrica é compatível com um escoamento **em evolução**, não com uma solução permanente.
 
-### Cuidados gerais
-
-* Cada figura é um **instantâneo**; em `time_mode = local` ele é um estado de pseudo-tempo, não um instante físico.
-* Os campos **nos nós** (`PointData`) são médias dos valores das células vizinhas; os **valores nas células** (`CellData`) são os exatos do solver. Máximos e mínimos nos nós são levemente suavizados.
-* Não conclua nada quantitativo sem estudo de independência de malha, convergência de Cd/Cl e comparação com dados de referência.
-
 ---
 
 ## Diagnóstico de problemas
@@ -441,9 +435,3 @@ Esse caso ainda oscilava em Cd e Cl, então a esteira assimétrica é compatíve
 * Wilcox, D. C. (2006). *Turbulence Modeling for CFD*, 3ª ed. DCW Industries.
 * Blazek, J. (2015). *Computational Fluid Dynamics: Principles and Applications*, 3ª ed. Elsevier.
 * Toro, E. F. (2009). *Riemann Solvers and Numerical Methods for Fluid Dynamics*, 3ª ed. Springer.
-
----
-
-## Licença
-
-Defina a licença do projeto (por exemplo MIT ou BSD-3) em um arquivo `LICENSE`.
