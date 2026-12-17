@@ -1,6 +1,6 @@
 # Fundamentação técnica
 
-Este documento descreve **o que o solver resolve e como**: as equações, o modelo de turbulência k-ω SST-2003, o método dos volumes finitos, o esquema convectivo AUSM+, a reconstrução MUSCL, os fluxos viscosos, as condições de contorno e a integração no tempo. O uso do programa está em [`../README.md`](../README.md).
+Este documento descreve **o que o solver resolve e como**: as equações, o modelo de turbulência k-ω SST-2003, o método dos volumes finitos, o esquema convectivo AUSM+, a reconstrução MUSCL, os fluxos viscosos, as condições de contorno e a integração no tempo. O uso do programa está em [`../Readme(1).md`](../Readme(1).md).
 
 ## Sumário
 
