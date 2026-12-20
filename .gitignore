@@ -1,0 +1,11 @@
+# Extensões
+*.o
+*.grid
+*.vtk
+*.csv
+*.exe 
+
+# Arquivos
+Geradores de Malha/geradorMalha
+Solvers/solverInviscidOgridV2
+Treinamento: Atividades/Yves/Ex1/C++/gpda-ex1
